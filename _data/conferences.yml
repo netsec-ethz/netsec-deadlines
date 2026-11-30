@@ -1,3 +1,222 @@
+- name: IEEE S&P (Oakland)
+  year: 2027
+  date: "May 17-20, 2027"
+  place: Montreal, Canada
+  description: IEEE Symposium on Security and Privacy
+  link: https://sp2027.ieee-security.org/cfpapers.html
+  deadline: # AoE
+    - "2026-06-11 23:59:59"
+    - "2026-11-17 23:59:59"
+  comment: "Abstract deadlines: June 4 and November 10, 2026."
+  tags: [PRIV, SEC]
+
+- name: USENIX Security
+  year: 2027
+  description: USENIX Security Symposium
+  date: "August 11-13, 2027"
+  place: Denver, CO, USA
+  link: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+  deadline: # AoE
+    - "2026-08-25 23:59"
+    - "2027-01-26 23:59"
+  comment: "Mandatory paper registration one week before each deadline (Aug 18, 2026 / Jan 19, 2027)."
+  tags: [SEC, PRIV]
+
+- name: NDSS
+  year: 2027
+  description: ISOC Network and Distributed System Security Symposium
+  date: "March 22-26, 2027"
+  place: Seoul, Republic of Korea
+  link: https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/
+  deadline: # AoE
+    - "2026-05-06 23:59"
+    - "2026-08-19 23:59"
+  tags: [SEC, PRIV]
+
+- name: ACM CCS
+  year: 2026
+  description: ACM Conference on Computer and Communications Security
+  date: "November 15-19, 2026"
+  place: The Hague, The Netherlands
+  link: https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html
+  deadline: # AoE
+    - "2026-01-14 23:59"
+    - "2026-04-29 23:59"
+  comment: "Abstract deadlines: January 7 and April 22, 2026. CCS 2027 (Oct 11-15, Atlanta) deadlines not yet announced."
+  tags: [SEC, PRIV]
+
+- name: Euro S&P
+  year: 2027
+  description: IEEE European Symposium on Security and Privacy
+  date: "July 5-9, 2027"
+  place: Madrid, Spain
+  link: https://eurosp2027.ieee-security.org/cfp.html
+  abstract: "2026-11-25 23:59"
+  deadline: "2026-12-02 23:59" # AoE
+  tags: [SEC, PRIV]
+
+- name: ASIACCS
+  year: 2027
+  description: ACM Asia Conference on Computer and Communications Security
+  date: "July 12-16, 2027"
+  place: Macau
+  link: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+  deadline: # AoE
+    - "2026-08-21 23:59"
+    - "2026-12-11 23:59"
+  tags: [SEC, PRIV]
+
+- name: PETS
+  year: 2027
+  description: Privacy Enhancing Technologies Symposium
+  date: "July 19-24, 2027"
+  place: Delft, The Netherlands
+  link: https://petsymposium.org/cfp27.php
+  deadline: # AoE
+    - "2026-05-31 23:59"
+    - "2026-08-31 23:59"
+    - "2026-11-30 23:59"
+    - "2027-02-28 23:59"
+  comment: Rolling deadline every quarter.
+  tags: [PRIV]
+
+- name: ACM AFT
+  year: 2026
+  description: ACM Conference on Advances in Financial Technologies
+  date: "October 6-9, 2026"
+  place: London, UK
+  link: https://aft.ifca.ai/aft26/CFP.html
+  abstract: "2026-05-20 23:59"
+  deadline: "2026-05-27 23:59" # AoE
+  tags: [CRYPTO]
+
+- name: ACM SIGCOMM
+  year: 2027
+  date: "August 8-12, 2027"
+  place: Bangkok, Thailand
+  description: SIGCOMM Conference
+  link: https://conferences.sigcomm.org/sigcomm/2027/cfp/
+  deadline: "2027-02-02 23:59"
+  comment: "Hard deadline; exact time/timezone not yet announced (AoE assumed)."
+  tags: [NET]
+
+- name: NSDI
+  year: 2027
+  date: "May 11-13, 2027"
+  place: Providence, RI, USA
+  description: USENIX Symposium on Networked Systems Design and Implementation
+  link: https://www.usenix.org/conference/nsdi27/call-for-papers
+  deadline:
+    - "2026-04-23 23:59"
+    - "2026-09-17 23:59"
+  timezone: America/New_York  # EDT
+  comment: "Abstract deadlines: April 16 and September 10, 2026."
+  tags: [NET]
+
+- name: CoNEXT
+  year: 2027
+  date: "December 6-9, 2027 (tentative)"
+  place: Rio de Janeiro, Brazil
+  description: International Conference on emerging Networking EXperiments and Technologies
+  link: https://conferences.sigcomm.org/co-next/2027/
+  deadline: # AoE
+    - "2026-12-04 23:59"
+    - "2027-06-04 23:59"
+  comment: "Paper registration one week before each deadline (Nov 27, 2026 / May 28, 2027)."
+  tags: [NET]
+
+- name: IEEE INFOCOM
+  year: 2027
+  date: "May 24-27, 2027"
+  place: Honolulu, HI, USA
+  description: IEEE International Conference on Computer Communications
+  link: https://infocom2027.ieee-infocom.org/call-papers
+  abstract: "2026-07-24 23:59"
+  deadline: "2026-07-31 23:59" # AoE
+  tags: [NET]
+
+- name: IEEE ICC
+  year: 2027
+  date: "May 30 - June 3, 2027"
+  place: Washington, DC, USA
+  description: IEEE International Conference on Communications
+  link: https://icc2027.ieee-icc.org/authors/call-symposium-papers
+  deadline: "2026-10-30 23:59"
+  comment: "Firm deadline; time/timezone not stated."
+  tags: [NET]
+
+- name: ACM IMC
+  year: 2027
+  date: "October 25-29, 2027"
+  place: Atlanta, GA, USA
+  description: ACM Internet Measurement Conference
+  link: https://conferences.sigcomm.org/imc/2027/cfp/
+  deadline: # AoE
+    - "2026-11-17 23:59"
+    - "2027-04-07 23:59"
+  comment: "Registration one week before each deadline (Nov 10, 2026 / Mar 31, 2027)."
+  tags: [NET]
+
+- name: HotNets
+  year: 2026
+  date: "November 16-17, 2026"
+  place: Salt Lake City, UT, USA
+  description: ACM Workshop on Hot Topics in Networks
+  link: https://conferences.sigcomm.org/hotnets/2026/cfp.html
+  deadline: "2026-07-16 23:59" # AoE
+  tags: [NET, WP]
+
+- name: IEEE ICNP
+  year: 2026
+  date: "October 5-8, 2026"
+  place: Tempe, AZ, USA
+  description: IEEE International Conference on Network Protocols
+  link: https://icnp26.cs.ucr.edu/cfp.html
+  abstract: "2026-05-15 23:59"
+  deadline: "2026-05-22 23:59" # AoE
+  tags: [NET]
+
+- name: EuroSys
+  year: 2027
+  date: "April 19-22, 2027"
+  place: Rabat, Morocco
+  description: European Conference on Computer Systems
+  link: https://2027.eurosys.org/cfp.html
+  deadline: # AoE
+    - "2026-05-14 23:59"
+    - "2026-09-24 23:59"
+  comment: "Abstract deadlines: May 7 and September 17, 2026."
+  tags: [NET]
+
+- name: DISC
+  year: 2026
+  date: "November 9-13, 2026"
+  place: Rome, Italy
+  description: International Symposium on Distributed Computing
+  link: https://www.disc-conference.org/wp/disc2026/call-for-papers/
+  abstract: "2026-05-27 23:59"
+  deadline: "2026-06-01 23:59" # AoE
+  tags: [NET]
+
+- name: SRDS
+  year: 2026
+  date: "September 22-24, 2026"
+  place: Rome, Italy
+  description: International Symposium on Reliable Distributed Systems
+  link: https://srds-conference.org/index.php/call-for-papers/
+  abstract: "2026-05-01 23:59"
+  deadline: "2026-05-08 23:59" # AoE, extended
+  tags: [SEC]
+
+- name: IEEE CNS
+  year: 2026
+  date: "September 14-17, 2026"
+  place: Newark, DE, USA
+  description: IEEE Conference on Communications and Network Security
+  link: https://cns2026.ieee-cns.org/authors/call-papers
+  deadline: "2026-05-18 23:59" # extended; timezone not stated
+  tags: [NET, SEC]
+
 - name: CCS
   description: ACM Conference on Computer and Communications Security
   year: 2024
@@ -315,7 +534,7 @@
 
 - name: ACM CCR 
   description: Computer Communication Review
-  link: https://www.sigcomm.org/for-authors/ccr-author-information
+  link: https://ccronline.sigcomm.org/ccr-author-information/
   deadline:
     - "%y-03-01 06:59"
     - "%y-06-01 06:59"
